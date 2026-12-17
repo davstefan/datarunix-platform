@@ -1,0 +1,91 @@
+<!--
+    Annex 1 (RO): technical specifications + every license (computer) of the client.
+    ${LICENSES_TABLE} is the table of licenses, built by the generator (one row per computer).
+-->
+<h1 class="annex">ANEXA 1</h1>
+<div class="subtitle">Specificații tehnice și licențe</div>
+
+<table class="meta">
+    <tr>
+        <td class="label">La contractul nr.:</td>
+        <td><strong>${CONTRACT_NUMBER}</strong></td>
+    </tr>
+    <tr>
+        <td class="label">Beneficiar:</td>
+        <td><strong>${CLIENT_NAME}</strong></td>
+    </tr>
+    <tr>
+        <td class="label">Data anexei:</td>
+        <td>${CONTRACT_DATE}</td>
+    </tr>
+</table>
+
+<h2>1. LICENȚE CONTRACTATE</h2>
+<p>Fiecare licență corespunde unui calculator și are propriul spațiu în Cloud DataRunix. Prezenta anexă înlocuiește
+    orice versiune anterioară a Anexei 1.</p>
+${LICENSES_TABLE}
+<p class="note">Spațiul în cloud este spațiul maxim ocupat în Cloud DataRunix de backup-urile licenței respective.
+    Pentru modurile fără cloud, spațiul nu se aplică.</p>
+
+<h2>2. CERINȚE ȘI CONFIGURAȚIE</h2>
+<ul>
+    <li>Sistem de operare: Windows 10 sau Windows 11.</li>
+    <li>Date suportate: fișiere și foldere; baze de date MySQL / MariaDB, PostgreSQL, SQL Server, Firebird, SQLite,
+        Access.</li>
+    <li>Destinații: local; destinații proprii ale BENEFICIARULUI (disc, NAS, folder de rețea, server SFTP); Cloud
+        DataRunix, într-un centru de date din Uniunea Europeană; combinații ale acestora.</li>
+    <li>Programare: backup automat după orarul stabilit de BENEFICIAR, într-un interval în care calculatorul este pornit
+        și conectat la rețea.</li>
+</ul>
+
+<h2>3. RETENȚIE ȘI ȘTERGERE</h2>
+<ul>
+    <li>Local și pe destinațiile proprii: după regulile de retenție configurate de BENEFICIAR.</li>
+    <li>Cloud DataRunix: se păstrează cel puțin ultimele 5 copii din fiecare tip de backup; copiile mai vechi se șterg
+        doar după ce au cel puțin 10 zile.</li>
+    <li>Aplicația de pe calculator nu poate șterge backup-uri din cloud (protecție împotriva ransomware).</li>
+    <li>La încetarea unei licențe, backup-urile ei din cloud se păstrează încă 30 de zile, apoi se șterg definitiv.</li>
+</ul>
+
+<h2>4. SECURITATE</h2>
+<table class="data">
+    <tr>
+        <th style="width:35%">Parametru</th>
+        <th>Detaliu</th>
+    </tr>
+    <tr>
+        <td>Criptare</td>
+        <td>AES-256-GCM, pe calculatorul BENEFICIARULUI, înainte de transfer</td>
+    </tr>
+    <tr>
+        <td>Chei de criptare</td>
+        <td>Pereche de chei post-cuantică (X25519 + ML-KEM-768) sau parolă, generate pe calculatorul BENEFICIARULUI; nu
+            sunt stocate de PRESTATOR</td>
+    </tr>
+    <tr>
+        <td>Rezerva cheilor</td>
+        <td>Opțional, pe email, la configurare, la cererea BENEFICIARULUI (doar în tranzit prin serviciul de email al
+            PRESTATORULUI, fără stocare)</td>
+    </tr>
+    <tr>
+        <td>Acces PRESTATOR la conținut</td>
+        <td>Imposibil: PRESTATORUL nu deține cheile</td>
+    </tr>
+    <tr>
+        <td>Transfer</td>
+        <td>Exclusiv prin conexiuni criptate (TLS)</td>
+    </tr>
+    <tr>
+        <td>Actualizări</td>
+        <td>Automate, numai versiuni semnate digital de PRESTATOR</td>
+    </tr>
+</table>
+
+<h2>5. NOTIFICĂRI</h2>
+<ul>
+    <li>Trimise de aplicație: backup reușit, avertisment, eroare; spațiul de stocare; starea licenței.</li>
+    <li>Trimise de PRESTATOR: expirarea licenței (cu 30, 15 și 5 zile înainte, în ziua expirării și a doua zi).</li>
+    <li>Notificările ajung doar la adresele de email confirmate de BENEFICIAR.</li>
+</ul>
+
+${SIGNATURES}

@@ -1,0 +1,3 @@
+<?php // end of every page: site.js (menu, Cookiebot loader, forms; Google tag only after consent, ids from Custom.php) 
+?>
+<script src="<?= site_url('assets/frontend/datarunix/js/site.js') ?>?v=<?= @filemtime(FCPATH . 'assets/frontend/datarunix/js/site.js') ?>" defer data-ga="<?= esc((string) get_setting('app_google_tag_id'), 'attr') ?>" data-ads="<?= esc((string) get_setting('app_google_ads_id'), 'attr') ?>" data-ads-lead="<?= esc((string) get_setting('app_google_ads_lead'), 'attr') ?>"></script>

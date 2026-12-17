@@ -1,0 +1,42 @@
+/* download, docs and marketing pages */
+.dlsec { padding: 64px 0 96px; background: var(--bg2); }
+.dlgrid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; align-items: start; }
+.dlmain, .dlside { display: grid; gap: 24px; min-width: 0; }
+.dlcard { display: grid; gap: 24px; }
+.dlhead { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.dlhead p { color: var(--ink2); }
+.dlbadge { display: inline-block; background: rgba(0, 152, 224, .12); color: #0870A8; font-weight: 700; font-size: 14px; padding: 6px 14px; border-radius: 999px; letter-spacing: .02em; }
+.dlmeta { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--ink2); font-size: 15px; }
+.dlmeta strong { color: var(--ink); }
+.dlbtn { justify-content: center; width: 100%; height: 60px; font-size: 17px; flex-wrap: wrap; }
+.dlbtn:disabled { opacity: .5; cursor: not-allowed; }
+.dlext { background: #fff; color: #0870A8; border-radius: 6px; padding: 2px 8px; font-size: 12px; font-weight: 700; }
+.dlnote { color: var(--mute); font-size: 14px; text-align: center; }
+.dlhelp { display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; background: #fff; border-radius: 20px; padding: 28px 32px; box-shadow: 0 0 0 1px rgba(11, 21, 48, .06); margin-top: 0; }
+.dlhelp h2 { font-size: 20px; letter-spacing: -.01em; }
+.dlhelp p { color: var(--ink2); margin-top: 6px; font-size: 15px; }
+.dlbox { background: #fff; border-radius: 20px; padding: 32px; box-shadow: 0 0 0 1px rgba(11, 21, 48, .06); }
+.dlbox h2 { font-size: 20px; letter-spacing: -.01em; }
+.dlbox .chk { margin-top: 14px; font-size: 15px; }
+.dlbox .chk li { font-weight: 400; color: var(--ink2); }
+.dlbox .chk strong { color: var(--ink); }
+.dlsteps { margin: 16px 0 0 20px; color: var(--ink2); font-size: 15px; display: grid; gap: 12px; }
+.dlfiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-bottom: 32px; }
+.dlfile { background: #fff; border-radius: 20px; padding: 28px; box-shadow: 0 0 0 1px rgba(11, 21, 48, .06); display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.dlft { display: flex; align-items: center; gap: 12px; }
+.dlsize, .dlupd { color: var(--mute); font-size: 14px; }
+.dlfile h2 { font-size: 18px; flex: 1; overflow-wrap: anywhere; }
+.dlfile .btn { justify-content: center; }
+.dlempty { text-align: center; margin-bottom: 32px; padding: 40px 24px; }
+.dlempty h2 { font-size: 20px; }
+.dlsec .dlfiles + .dlhelp, .dlsec .dlempty + .dlhelp { margin-top: 0; }
+@media (max-width: 960px) {
+    .dlgrid { grid-template-columns: 1fr; }
+    .dlfiles { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+    .dlsec { padding: 40px 0 64px; }
+    .dlfiles { grid-template-columns: 1fr; }
+    .dlhelp, .dlbox { padding: 24px; }
+    .dlhelp .btn { width: 100%; justify-content: center; }
+}

@@ -1,0 +1,60 @@
+<!-- Annex 2 (RO): service level agreement. -->
+<h1 class="annex">ANEXA 2</h1>
+<div class="subtitle">Acord privind nivelul serviciilor (SLA)</div>
+
+<table class="meta">
+    <tr><td class="label">La contractul nr.:</td><td><strong>${CONTRACT_NUMBER}</strong></td></tr>
+    <tr><td class="label">Beneficiar:</td><td><strong>${CLIENT_NAME}</strong></td></tr>
+    <tr><td class="label">Data anexei:</td><td>${CONTRACT_DATE}</td></tr>
+</table>
+
+<h2>1. DOMENIU DE APLICARE</h2>
+<p>Angajamentele de disponibilitate din prezenta anexă se aplică serviciilor operate de PRESTATOR: validarea licențelor și Cloud DataRunix. Pentru destinațiile proprii ale BENEFICIARULUI (disc, NAS, folder de rețea, server SFTP), PRESTATORUL nu își asumă obligații privind disponibilitatea, integritatea sau accesibilitatea datelor, acestea fiind responsabilitatea BENEFICIARULUI.</p>
+<p>Backup-urile locale și pe destinațiile proprii continuă și atunci când serviciile PRESTATORULUI sunt temporar indisponibile; aplicația funcționează fără conexiune o perioadă limitată (Contract, art. 3.3).</p>
+
+<h2>2. DISPONIBILITATE</h2>
+<table class="data">
+    <tr><th>Componentă</th><th class="num">Disponibilitate țintă lunară</th><th class="num">Indisponibilitate maximă / lună</th></tr>
+    <tr><td>Validarea licențelor</td><td class="num">99,5%</td><td class="num">aprox. 3,6 ore</td></tr>
+    <tr><td>Cloud DataRunix (stocare)</td><td class="num">99,5% *</td><td class="num">aprox. 3,6 ore</td></tr>
+</table>
+<p class="note">* Stocarea este furnizată prin furnizorul de infrastructură Backblaze B2, într-un centru de date din Uniunea Europeană. PRESTATORUL depune eforturi rezonabile pentru menținerea nivelului indicat, dar nu răspunde pentru indisponibilitățile cauzate exclusiv de acest furnizor.</p>
+
+<h2>3. EXCLUDERI</h2>
+<p>Nu intră în calculul disponibilității și nu generează credite:</p>
+<ul>
+    <li>mentenanța planificată, anunțată cu cel puțin 24 de ore înainte;</li>
+    <li>incidentele cauzate de factori externi (furnizori terți, forță majoră, atacuri informatice de tip DDoS);</li>
+    <li>indisponibilitățile cauzate de acțiunile sau configurațiile BENEFICIARULUI;</li>
+    <li>indisponibilitățile cauzate exclusiv de furnizorul de infrastructură de stocare;</li>
+    <li>indisponibilitățile infrastructurii proprii a BENEFICIARULUI (rețea, NAS, server SFTP).</li>
+</ul>
+
+<h2>4. TIMP DE RĂSPUNS LA SUPORT</h2>
+<table class="data">
+    <tr><th>Severitate</th><th>Descriere</th><th class="num">Timp de răspuns *</th></tr>
+    <tr><td>Critic (P1)</td><td>Serviciu complet indisponibil</td><td class="num">8 ore lucrătoare</td></tr>
+    <tr><td>Major (P2)</td><td>Funcționalități esențiale afectate</td><td class="num">12 ore lucrătoare</td></tr>
+    <tr><td>Minor (P3)</td><td>Impact limitat, funcționalitate parțială</td><td class="num">36 ore lucrătoare</td></tr>
+</table>
+<p class="note">* Ore lucrătoare: luni–vineri, 09:00–18:00, ora României, cu excepția sărbătorilor legale. Solicitările de suport se trimit la support@datarunix.com.</p>
+
+<h2>5. CREDITE SLA</h2>
+<p>Dacă disponibilitatea lunară nu este respectată din cauze imputabile exclusiv PRESTATORULUI, BENEFICIARUL poate solicita un credit, aplicat facturii următoare:</p>
+<table class="data">
+    <tr><th>Disponibilitate lunară efectivă</th><th>Credit</th><th>Observații</th></tr>
+    <tr><td>99,5% sau mai mult</td><td>0%</td><td>Nivel contractual respectat</td></tr>
+    <tr><td>99,0% – 99,49%</td><td>5% din valoarea lunii afectate</td><td></td></tr>
+    <tr><td>98,0% – 98,99%</td><td>10% din valoarea lunii afectate</td><td></td></tr>
+    <tr><td>Sub 98,0%</td><td>20% din valoarea lunii afectate</td><td></td></tr>
+</table>
+<p class="note">Creditele nu se cumulează între luni, nu pot depăși valoarea serviciilor din luna afectată, nu reprezintă o recunoaștere a răspunderii și nu înlătură limitările de răspundere din Contract.</p>
+
+<h2>6. SOLICITAREA CREDITELOR</h2>
+<ul>
+    <li>BENEFICIARUL trimite solicitarea în scris la support@datarunix.com, în cel mult 15 zile calendaristice de la incident.</li>
+    <li>PRESTATORUL analizează solicitarea și răspunde în cel mult 10 zile lucrătoare.</li>
+    <li>Creditele aprobate se aplică facturii următoare.</li>
+</ul>
+
+${SIGNATURES}

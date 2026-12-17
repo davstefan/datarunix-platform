@@ -1,0 +1,284 @@
+/* About (/about-us): page rules only, on top of site.css + pages.css. Minified to about.min.css (gen_pages.py) and inlined. */
+
+/* hero image (the hero itself: pages.css) */
+.afig {
+    margin-top: 80px;
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 50px 90px -45px rgba(11, 21, 48, .45), 0 0 0 1px rgba(11, 21, 48, .05);
+}
+
+.afig img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2/1;
+    object-fit: cover;
+}
+
+.afig figcaption {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    background: rgba(255, 255, 255, .92);
+    backdrop-filter: blur(6px);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 13px;
+    color: var(--ink2);
+}
+
+/* why (sticky title + text) */
+.story {
+    padding-top: 72px;
+}
+
+.story .rsplit .head h2 {
+    max-width: 440px;
+}
+
+.prose p {
+    font-size: 18px;
+    color: var(--ink2);
+}
+
+.prose p+p {
+    margin-top: 22px;
+}
+
+.prose .pull {
+    margin-top: 44px;
+    padding-top: 36px;
+    border-top: 1px solid var(--line);
+    font-size: 24px;
+    line-height: 1.4;
+    letter-spacing: -.015em;
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* principles */
+.princ {
+    background: var(--bg2);
+}
+
+.princ h2 {
+    max-width: 720px;
+}
+
+.pgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 72px;
+    border-top: 1px solid var(--line);
+}
+
+.pgrid>div {
+    padding: 44px 56px 48px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.pgrid>div:nth-child(even) {
+    padding: 44px 0 48px 56px;
+    border-left: 1px solid var(--line);
+}
+
+.pgrid .num {
+    display: block;
+    margin-bottom: 18px;
+}
+
+.pgrid h3 {
+    font-size: 22px;
+    letter-spacing: -.02em;
+}
+
+.pgrid p {
+    color: var(--ink2);
+    margin-top: 12px;
+    font-size: 16.5px;
+    max-width: 470px;
+}
+
+/* product (dark) */
+.prod .phead {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: end;
+}
+
+.prod .phead p {
+    color: #A9B6CF;
+    font-size: 18px;
+}
+
+.prod .phead p+p {
+    margin-top: 14px;
+}
+
+.feat {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 48px;
+    margin: 72px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.feat li {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 16px;
+    align-items: start;
+}
+
+.feat .ic {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(60, 200, 216, .12);
+    display: grid;
+    place-items: center;
+    color: var(--cyan);
+}
+
+.feat b {
+    font-weight: 600;
+    font-size: 16.5px;
+    display: block;
+    padding-top: 10px;
+    line-height: 1.4;
+}
+
+.prod .specs {
+    justify-content: space-between;
+}
+
+.prod .more {
+    margin-top: 56px;
+}
+
+.btn-w {
+    background: #fff;
+    color: var(--ink);
+}
+
+.btn-w:hover {
+    background: #E6F4FC;
+}
+
+/* company */
+.cgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.cgrid .prose {
+    margin-top: 24px;
+}
+
+.cscard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    background: var(--bg2);
+    border-radius: 20px;
+    padding: 56px 40px;
+    min-height: 300px;
+    transition: box-shadow .2s;
+}
+
+.cscard:hover {
+    box-shadow: 0 0 0 1px #CBD5E3;
+}
+
+.cscard img {
+    width: 192px;
+    height: auto;
+}
+
+.csurl {
+    font-size: 15px;
+    color: #0870A8;
+    font-weight: 600;
+}
+
+.cscard:hover .arrow {
+    transform: translate(2px, -2px);
+}
+
+@media (max-width: 960px) {
+
+    .prod .phead,
+    .cgrid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .feat {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .pgrid {
+        grid-template-columns: 1fr;
+    }
+
+    .pgrid>div,
+    .pgrid>div:nth-child(even) {
+        padding: 36px 0;
+        border-left: 0;
+    }
+
+    .afig {
+        margin-top: 56px;
+    }
+}
+
+@media (max-width: 600px) {
+    .feat {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .afig img {
+        aspect-ratio: 4/3;
+    }
+
+    .afig figcaption {
+        font-size: 12px;
+        left: 12px;
+        bottom: 12px;
+    }
+
+    .prose .pull {
+        font-size: 21px;
+    }
+
+    .prod .specs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 28px 20px;
+    }
+
+    .prod .specs div:first-child {
+        grid-column: 1/-1;
+    }
+
+    .cbox {
+        padding: 64px 22px;
+    }
+
+    .cscard {
+        min-height: 220px;
+        padding: 40px 24px;
+    }
+
+    .cscard img {
+        width: 170px;
+    }
+}

@@ -1,0 +1,35 @@
+<!--
+    Annex 3 (RO): prices. ${PRICES_TABLE} is built by the generator: one row per license + totals (VAT from settings).
+-->
+<h1 class="annex">ANEXA 3</h1>
+<div class="subtitle">Prețuri și condiții comerciale</div>
+
+<table class="meta">
+    <tr><td class="label">La contractul nr.:</td><td><strong>${CONTRACT_NUMBER}</strong></td></tr>
+    <tr><td class="label">Beneficiar:</td><td><strong>${CLIENT_NAME}</strong></td></tr>
+    <tr><td class="label">Data anexei:</td><td>${CONTRACT_DATE}</td></tr>
+</table>
+
+<h2>1. PREȚURI</h2>
+${PRICES_TABLE}
+<p class="note">Prețurile sunt în ${CURRENCY}, fără TVA. Valoarea pe licență = prețul lunar × numărul de luni ale perioadei licenței; discountul negociat se scade din această valoare. Facturile se emit la valorile din coloana „Valoare fără TVA”.</p>
+
+<h2>2. CONDIȚII DE PLATĂ</h2>
+<ul>
+    <li>Factura inițială se achită în 14 zile calendaristice de la emitere. Licențele se activează după achitarea integrală a acesteia.</li>
+    <li>La prelungire, factura se achită în 14 zile calendaristice de la emitere, dar nu mai târziu de data expirării licenței în vigoare.</li>
+    <li>La expirarea unei licențe (și după o eventuală perioadă de grație convenită), backup-urile ei automate se opresc, indiferent de termenul de plată al facturii de prelungire; ele repornesc automat după plată și prelungire.</li>
+    <li>Plata se face prin transfer bancar, în contul PRESTATORULUI indicat pe factură.</li>
+</ul>
+
+<h2>3. MODIFICAREA PREȚURILOR</h2>
+<p>PRESTATORUL poate modifica tarifele; noile prețuri se aplică de la următoarea perioadă de facturare și se comunică BENEFICIARULUI în prealabil. Facturile emise și perioadele achitate nu sunt afectate.</p>
+
+<h2>4. FACTURARE</h2>
+<ul>
+    <li>Facturile se emit în format electronic și se trimit la adresa de email indicată de BENEFICIAR.</li>
+    <li>BENEFICIARUL comunică PRESTATORULUI orice modificare a datelor de facturare în cel mult 5 zile lucrătoare.</li>
+    <li>Facturile emise greșit din cauza datelor incorecte furnizate de BENEFICIAR se refac pe cheltuiala acestuia.</li>
+</ul>
+
+${SIGNATURES}

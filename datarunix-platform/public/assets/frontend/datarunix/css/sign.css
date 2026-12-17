@@ -1,0 +1,46 @@
+/* Document signing page (sign.php): steps, document list, signature pad */
+.sgsec { padding: 64px 0 96px; }
+.sgw { max-width: 820px; }
+.sgstep { display: flex; align-items: center; gap: 12px; font-size: 20px; letter-spacing: -.01em; margin: 36px 0 12px; }
+.ctcard > .sgstep:first-child { margin-top: 0; }
+.sgstep span { display: inline-flex; flex: 0 0 30px; width: 30px; height: 30px; border-radius: 50%; background: #0870A8; color: #fff; font-size: 14px; font-weight: 600; align-items: center; justify-content: center; }
+.sgtx { color: var(--ink2); margin: 0 0 14px; }
+.sgdocs { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; text-align: left; }
+.sgdoc { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line); color: var(--ink); }
+.sgdoc:last-child { border-bottom: 0; }
+.sgdoc:hover { background: var(--bg2); color: #0870A8; }
+.sgdoc svg { flex: 0 0 auto; }
+.sgdoc .nm { flex: 1; min-width: 0; font-weight: 500; }
+.sgdoc .op { color: #0870A8; font-size: 14px; white-space: nowrap; }
+.sgf { margin-top: 0; grid-template-columns: 1.4fr 1fr; }
+.sgacc { display: flex; gap: 12px; align-items: flex-start; margin-top: 18px; font-size: 15px; color: var(--ink2); cursor: pointer; }
+.sgacc input { flex: 0 0 20px; width: 20px; height: 20px; margin-top: 2px; accent-color: #0870A8; }
+.sgpad { position: relative; border: 2px dashed #B6C3D8; border-radius: 14px; background: #fff; height: 200px; touch-action: none; }
+.sgpad.signed { border-color: #0870A8; border-style: solid; }
+.sgpad canvas { width: 100%; height: 100%; display: block; cursor: crosshair; touch-action: none; }
+.sgpadhint { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--mute); pointer-events: none; text-align: center; padding: 16px; }
+.sgpad:after { content: ""; position: absolute; left: 8%; right: 8%; bottom: 42px; border-bottom: 1px solid var(--line); pointer-events: none; }
+.sgclr { text-align: right; margin-top: 6px; }
+.sgclr button { background: none; border: 0; padding: 4px 0; font: inherit; font-size: 14px; color: #0870A8; text-decoration: underline; cursor: pointer; }
+.sgcode { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.sgcode .btn { height: 48px; }
+.sgcode .fld input { width: 160px; text-align: center; letter-spacing: 4px; font-weight: 600; }
+.sgcm { font-size: 14px; margin: 10px 0 0; font-weight: 500; }
+.sgcm:empty { display: none; }
+.sgcm.ok { color: #067647; }
+.sgcm.err { color: #B42318; }
+#signMsg { margin-top: 24px; }
+.sgsubmit { width: 100%; justify-content: center; margin-top: 24px; }
+.sgsubmit[disabled], .sgcode .btn[disabled] { opacity: .6; cursor: progress; }
+.sgleg { margin: 14px 0 0; text-align: center; font-size: 14px; color: var(--mute); }
+.sgcenter { text-align: center; }
+.sgcenter h2 { margin-bottom: 10px; }
+.sgcenter .sgdocs { margin-top: 24px; }
+.sgico { width: 72px; height: 72px; border-radius: 50%; margin: 0 auto 22px; display: flex; align-items: center; justify-content: center; }
+.sgico.ok { background: #ECFDF3; color: #067647; }
+.sgico.warn { background: #FFFAEB; color: #93370D; }
+.sgico.bad { background: #FEF3F2; color: #B42318; }
+.sghelp { text-align: center; color: var(--mute); font-size: 14px; margin: 28px 0 0; }
+.sghelp a { color: #0870A8; }
+@media (max-width: 960px) { .sgsec { padding: 40px 0 72px; } }
+@media (max-width: 600px) { .sgf { grid-template-columns: 1fr; } .sgdoc .op { display: none; } .sgcode .fld, .sgcode .btn { flex: 1 1 100%; } .sgcode .fld input { width: 100%; } }

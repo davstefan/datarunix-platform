@@ -1,0 +1,55 @@
+/* BackupBot order page (personal link): site.css + pages.css + this file */
+.ordsec { padding-top: 40px; }
+.ordw { max-width: 880px; }
+.ordc { padding: 32px; margin-bottom: 24px; }
+.ordc-c { text-align: center; }
+.ordc h2 { font-size: 22px; }
+.ordc a:not(.btn) { color: #0870A8; }
+.ordlic { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.ordlic small { display: block; color: var(--mute); font-size: 14px; }
+.ordlic b { display: block; margin-top: 4px; color: var(--ink); overflow-wrap: anywhere; }
+.ordlic .ord-exp { color: #B42318; }
+#bbOrderMsg { margin-bottom: 24px; }
+#bbOrderLookupMsg { margin-bottom: 16px; }
+#bbOrderMsg.err, #bbOrderLookupMsg.err { background: #FEF3F2; color: #B42318; }
+#bbOrderMsg.ok, #bbOrderLookupMsg.ok { background: #ECFDF3; color: #067647; }
+#bbOrderMsg.ok { text-align: center; }
+.ordopt { border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-top: 14px; }
+.ordradio { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+.ordradio input { width: 20px; height: 20px; margin-top: 2px; flex: none; accent-color: var(--blue); }
+.ordradio b { display: block; color: var(--ink); }
+.ordradio small { display: block; color: var(--ink2); font-size: 14px; margin-top: 2px; }
+.ordopt select, .ordc .fld select { width: 100%; }
+.ordopt select {
+  margin-top: 12px; font: inherit; font-size: 16px; color: var(--ink); border: 1px solid #CBD5E3; border-radius: 12px;
+  padding: 13px 44px 13px 16px; appearance: none;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235E6A80' stroke-width='1.8'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E") no-repeat right 16px center;
+}
+.ordopt select:disabled { opacity: .55; }
+.ordopt select:focus { outline: 0; border-color: var(--blue); box-shadow: 0 0 0 4px rgba(0,152,224,.15); }
+.ordquote { background: var(--bg2); border-radius: 14px; padding: 16px 18px; margin-top: 20px; }
+.ordline { color: var(--ink2); font-size: 14px; margin-bottom: 6px; }
+.ordline:empty { display: none; }
+.ordrow { display: flex; justify-content: space-between; gap: 16px; }
+.ordtot { font-weight: 700; font-size: 20px; color: var(--ink); margin-top: 4px; }
+.ordhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; }
+.ordhead .btn { padding: 10px 18px; }
+.ordc .fgrid2 { margin-top: 8px; grid-template-columns: repeat(3, 1fr); }
+.ordc .fgrid2 .ordf8 { grid-column: span 2; }
+.ordnote { color: var(--ink2); margin-bottom: 20px; }
+.ordnote b { color: var(--ink); overflow-wrap: anywhere; }
+.ordsubmit { width: auto; }
+.ordlist { list-style: none; margin: 20px 0 24px; padding: 0; display: grid; gap: 8px; }
+.ordlist li { overflow-wrap: anywhere; }
+.ordbtns { display: flex; flex-wrap: wrap; gap: 12px; }
+.ordcancel { margin-top: 20px; }
+.ordcancel[hidden] { display: none; }
+.ordcancel p { margin-bottom: 14px; }
+.ordc>p { color: var(--ink2); margin-top: 10px; }
+@media (max-width: 760px) {
+  .ordc { padding: 24px 18px; }
+  .ordlic { grid-template-columns: 1fr; gap: 14px; }
+  .ordc .fgrid2 { grid-template-columns: 1fr; }
+  .ordc .fgrid2 .ordf8 { grid-column: auto; }
+  .ordsubmit, .ordbtns .btn { width: 100%; justify-content: center; }
+}

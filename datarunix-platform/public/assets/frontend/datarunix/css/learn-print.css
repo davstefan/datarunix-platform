@@ -1,0 +1,196 @@
+/* A4 print view of the "Siguranța datelor în firmă" issues (learn/data_safety_issue_print.php), source of the PDFs.
+   Ported from the campaign HTML designs (Siguranta_datelor_Nr*_simplu.html); every class has the ia- prefix. Minified to learn-print.min.css. */
+@font-face { font-family: Inter; font-style: normal; font-weight: 400 800; font-display: block; src: url(../fonts/inter/inter-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: Inter; font-style: normal; font-weight: 400 800; font-display: block; src: url(../fonts/inter/inter-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@page { size: A4; margin: 0; }
+html, body { margin: 0; padding: 0; }
+
+/* colours of the blocks (data keys in learn/lang: red, navy, blue, teal, amber, grey) */
+.ia-c-red { --c: #E0565B; }
+.ia-c-navy { --c: #0E1A3A; }
+.ia-c-blue { --c: #3E5AA8; }
+.ia-c-teal { --c: #2A9BB0; }
+.ia-c-amber { --c: #E8B84A; }
+.ia-c-grey { --c: #C9D1E0; }
+.ia-print * { box-sizing: border-box; margin: 0; padding: 0; }
+body.ia-print { font-family: 'Inter', Arial, sans-serif; color: #1B2440; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.ia-page { width: 210mm; height: 297mm; position: relative; overflow: hidden; page-break-after: always; }
+.ia-page:last-child { page-break-after: auto; }
+
+/* ---------- page 1 ---------- */
+.ia-p1 { background: #0E1A3A; color: #F3F5F9; padding: 20mm 18mm 16mm; }
+.ia-p1 .ia-top { display: flex; justify-content: space-between; align-items: flex-start; }
+.ia-series { font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; color: #3CC8D8; font-weight: 700; }
+.ia-p1 h1 { font-size: 36pt; line-height: 1.08; font-weight: 800; margin-top: 20mm; letter-spacing: -0.5px; }
+.ia-p1 h1 span { color: #3CC8D8; }
+.ia-lead { font-size: 13pt; line-height: 1.5; color: #AFC0DA; margin-top: 8mm; max-width: 150mm; }
+.ia-heroes { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6mm; margin-top: 22mm; }
+.ia-hero { background: #18284F; border-radius: 10px; padding: 8mm 6mm 7mm; border-top: 4px solid #3CC8D8; }
+.ia-hero.ia-c-teal { border-top-color: #3CC8D8; }
+.ia-hero.ia-c-red { border-top-color: #E0565B; }
+.ia-hero.ia-c-amber { border-top-color: #E8B84A; }
+.ia-hero .ia-num { font-size: 34pt; font-weight: 800; line-height: 1; letter-spacing: -1px; }
+.ia-hero .ia-what { font-size: 10.5pt; font-weight: 700; margin-top: 4mm; }
+.ia-hero .ia-mean { font-size: 9.5pt; line-height: 1.45; color: #AFC0DA; margin-top: 2.5mm; }
+.ia-p1 .ia-quote { margin-top: 18mm; font-size: 12pt; line-height: 1.5; color: #F3F5F9; border-left: 3px solid #4FD1A5; padding-left: 5mm; max-width: 160mm; }
+.ia-p1 .ia-foot { position: absolute; left: 18mm; right: 18mm; bottom: 12mm; display: flex; justify-content: space-between; align-items: flex-end; font-size: 8pt; color: #8796B3; }
+
+/* ---------- light pages ---------- */
+.ia-light { background: #F6F8FC; padding: 14mm 18mm 16mm; }
+.ia-eyebrow { font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; color: #2A9BB0; font-weight: 700; }
+.ia-light h2 { font-size: 22pt; font-weight: 800; color: #0E1A3A; margin-top: 3mm; line-height: 1.15; letter-spacing: -0.3px; }
+.ia-light .ia-intro { font-size: 11pt; color: #4A5878; margin-top: 3mm; line-height: 1.5; }
+.ia-card { background: #FFFFFF; border-radius: 10px; box-shadow: 0 1px 3px rgba(14,26,58,0.08), 0 4px 14px rgba(14,26,58,0.05); }
+
+.ia-chart { margin-top: 5mm; padding: 6mm 8mm 6mm; }
+.ia-chart h3, .ia-box h3 { font-size: 11.5pt; font-weight: 800; color: #0E1A3A; }
+.ia-chart .ia-sub { font-size: 9pt; color: #6A7896; margin-top: 1mm; }
+.ia-bar-row { display: grid; grid-template-columns: 46mm 1fr; gap: 4mm; align-items: center; margin-top: 4mm; }
+.ia-bar-label b { display: block; font-size: 10pt; color: #0E1A3A; }
+.ia-bar-label span { display: block; font-size: 8.5pt; color: #6A7896; line-height: 1.35; margin-top: 0.8mm; }
+.ia-bar-track { position: relative; height: 8mm; }
+.ia-bar { background: var(--c); height: 8mm; border-radius: 4px; display: flex; align-items: center; justify-content: flex-end; padding-right: 3mm; color: #fff; font-weight: 800; font-size: 11pt; }
+.ia-bar-note { font-size: 8.5pt; color: #6A7896; margin-top: 1mm; }
+
+.ia-two { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: 5mm; }
+.ia-box { padding: 5mm 7mm; }
+.ia-big { font-size: 26pt; font-weight: 800; color: #0E1A3A; line-height: 1; margin-top: 3mm; letter-spacing: -0.5px; }
+.ia-big small { display:block; margin-top:1.5mm; font-size: 10.5pt; font-weight: 700; color: #4A5878; letter-spacing: 0; }
+.ia-box p { font-size: 9.5pt; color: #4A5878; line-height: 1.5; margin-top: 2.5mm; }
+.ia-icons { display: flex; flex-wrap: wrap; gap: 0.9mm; margin-top: 4mm; }
+.ia-icons i { width: 2.7mm; height: 2.7mm; border-radius: 0.6mm; display: block; background: var(--c); }
+.ia-legend { display: flex; gap: 5mm; font-size: 8.5pt; color: #4A5878; margin-top: 3mm; }
+.ia-legend em { font-style: normal; display: inline-flex; align-items: center; gap: 1.5mm; }
+.ia-legend em::before { content: ""; width: 3mm; height: 3mm; border-radius: 0.8mm; background: var(--c); display: inline-block; }
+
+.ia-donut-wrap { display: flex; align-items: center; gap: 5mm; margin-top: 3mm; }
+
+.ia-pfoot { position: absolute; left: 18mm; right: 18mm; bottom: 10mm; display: flex; justify-content: space-between; align-items: center; font-size: 7.5pt; color: #8796B3; border-top: 1px solid #DDE3EE; padding-top: 3mm; }
+.ia-pfoot img { height: 5mm; }
+
+/* timeline */
+.ia-timeline { margin-top: 5mm; padding: 6mm 8mm; }
+.ia-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin-top: 5mm; position: relative; }
+.ia-steps::before { content: ""; position: absolute; left: 6mm; right: 6mm; top: 6mm; height: 2px; background: #DDE3EE; }
+.ia-step { position: relative; }
+.ia-dot { width: 12mm; height: 12mm; border-radius: 50%; background: #0E1A3A; color: #fff; font-weight: 800; font-size: 12pt; display: flex; align-items: center; justify-content: center; position: relative; }
+.ia-step:last-child .ia-dot { background: #E0565B; }
+.ia-step b { display: block; font-size: 10pt; color: #0E1A3A; margin-top: 3.5mm; }
+.ia-step span { display: block; font-size: 8.8pt; color: #4A5878; line-height: 1.45; margin-top: 1.2mm; }
+.ia-loss { margin-top: 5mm; background: #FDECEC; border-radius: 8px; padding: 4mm 5mm; display: flex; align-items: center; gap: 5mm; }
+.ia-loss .ia-amt { font-size: 24pt; font-weight: 800; color: #C23B41; white-space: nowrap; }
+.ia-loss p { font-size: 9.5pt; color: #5A2A2D; line-height: 1.45; }
+
+.ia-todo { margin-top: 5mm; padding: 6mm 8mm 4mm; }
+.ia-todo ol { list-style: none; margin-top: 4mm; }
+.ia-todo li { display: grid; grid-template-columns: 9mm 1fr; gap: 3mm; padding: 2.2mm 0; border-top: 1px solid #EEF1F6; align-items: start; }
+.ia-todo li:first-child { border-top: none; }
+.ia-check { width: 7mm; height: 7mm; border-radius: 2mm; border: 2px solid #4FD1A5; display: flex; align-items: center; justify-content: center; color: #2EAE85; font-weight: 800; font-size: 9pt; }
+.ia-todo li b { font-size: 10pt; color: #0E1A3A; display: block; }
+.ia-todo li span { font-size: 9pt; color: #4A5878; line-height: 1.45; display: block; margin-top: 0.6mm; }
+
+.ia-next { margin-top: 4mm; background: #0E1A3A; color: #F3F5F9; border-radius: 10px; padding: 5mm 7mm; display: flex; gap: 5mm; align-items: center; }
+.ia-next .ia-lbl { font-size: 8.5pt; letter-spacing: 2px; text-transform: uppercase; color: #3CC8D8; font-weight: 700; white-space: nowrap; }
+.ia-next p { font-size: 10.5pt; line-height: 1.45; }
+
+
+
+
+
+.ia-ask { margin-top: 4mm; font-size: 12pt; font-weight: 700; color: #0E1A3A; line-height: 1.4; border-left: 3px solid #4FD1A5; padding-left: 5mm; }
+.ia-y26 { margin-top: 5mm; padding: 4.5mm 7mm; }
+.ia-y26 .ia-tag { display:inline-block; background:#E8F7F2; color:#1F8A6B; font-weight:800; font-size:8.5pt; letter-spacing:1px; border-radius:4px; padding:1mm 2.5mm; }
+.ia-y26 h3 { margin-top: 2mm; }
+.ia-stack { display:flex; height: 9mm; border-radius: 4px; overflow:hidden; margin-top: 4mm; }
+.ia-stack div { background: var(--c); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:800; font-size:10pt; }
+.ia-stack-legend { display:grid; grid-template-columns: 42fr 14fr 13fr 31fr; margin-top: 2mm; font-size: 8.3pt; color:#4A5878; line-height:1.3; }
+.ia-stack-legend div { padding-right: 2mm; }
+.ia-y26 p { font-size: 9.5pt; color:#4A5878; line-height:1.5; margin-top: 3mm; }
+.ia-credit { display:flex; align-items:center; gap:2.5mm; white-space:nowrap; flex:none; }
+.ia-credit span { font-size:8.5pt; font-weight:700; color:#0E1A3A; }
+.ia-credit img { height:6mm !important; }
+.ia-credit-dark span { color:#F3F5F9; }
+.ia-pfoot > div:first-child, .ia-foot > div:first-child { padding-right:6mm; }
+.ia-series { font-size: 10pt; }
+.ia-series-sub { font-size: 10pt; color:#AFC0DA; margin-top: 2mm; line-height:1.4; }
+.ia-partners { display:flex; align-items:center; justify-content:center; gap:5mm; margin-top:8mm; height:20mm; }
+.ia-p1 .ia-top { justify-content:center; text-align:center; }
+.ia-partners .ia-slot { display: flex; align-items: center; background: #FFFFFF; border-radius: 6px; padding: 2mm 3mm; }
+.ia-slot img { display: block; width: auto; }
+.ia-pt-iconta .ia-slot img { height: 9mm; }
+.ia-pt-tribul .ia-slot img { height: 15mm; }
+.ia-collab { font-size: 10pt; color:#AFC0DA; white-space:nowrap; }
+.ia-partners img.ia-dr { height: 10.5mm; width:auto; display:block; }
+.ia-partners a, .ia-credit a { display:block; line-height:0; }
+
+/* ---------- Nr. 2 ---------- */
+.ia-hero .ia-num.ia-sm { font-size: 27pt; }
+.ia-case { margin-top: 4.5mm; padding: 5mm 7mm 5mm 6mm; display: grid; grid-template-columns: 1fr 33mm; gap: 6mm; border-left: 4px solid var(--c); }
+.ia-case h3 { font-size: 13pt; font-weight: 800; color: #0E1A3A; }
+.ia-case .ia-when { font-size: 8.8pt; color: #6A7896; margin-top: 0.8mm; font-weight: 700; letter-spacing: .3px; }
+.ia-case .ia-facts { margin-top: 2.5mm; }
+.ia-case .ia-facts > div { display: grid; grid-template-columns: 24mm 1fr; gap: 3mm; font-size: 9.2pt; line-height: 1.45; color: #4A5878; padding: 1.4mm 0; border-top: 1px solid #EEF1F6; }
+.ia-case .ia-facts > div:first-child { border-top: none; }
+.ia-case .ia-facts b { color: #0E1A3A; font-size: 8.8pt; }
+.ia-case .ia-stat { align-self: center; text-align: center; background: #F6F8FC; border-radius: 8px; padding: 5mm 2mm; }
+.ia-case .ia-stat .ia-n { font-size: 26pt; font-weight: 800; color: var(--c); line-height: 1; letter-spacing: -0.5px; }
+.ia-case .ia-stat span { display: block; font-size: 8.5pt; color: #4A5878; margin-top: 2mm; line-height: 1.35; font-weight: 700; }
+.ia-chips { display: flex; flex-wrap: wrap; gap: 1.4mm; }
+.ia-chips span { background: #FDECEC; color: #8A2A2E; font-size: 8.3pt; font-weight: 700; border-radius: 3px; padding: 0.7mm 2mm; }
+.ia-dur { margin-top: 5mm; padding: 6mm 8mm 5mm; }
+.ia-dur .ia-bar-row { grid-template-columns: 42mm 1fr; }
+.ia-bar.ia-c-unknown { background: repeating-linear-gradient(45deg, #FDECEC, #FDECEC 6px, #F7D4D6 6px, #F7D4D6 12px); color: #C23B41; justify-content: flex-start; padding-left: 3mm; border: 1.5px dashed #E0565B; }
+.@N2 @PG3 .ia-todo li { padding: 3mm 0; }
+.@N2 @PG3 .ia-dur { margin-top: 6mm; }
+.@N2 @PG3 .ia-todo { margin-top: 6mm; }
+.@N2 @PG3 .ia-ask { margin-top: 7mm; }
+.@N2 @PG3 .ia-next { margin-top: 6mm; }
+.ia-todo li .ia-ex { display: inline-block; font-style: normal; font-size: 7.8pt; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; color: #2A9BB0; background: #E6F5F8; border-radius: 3px; padding: 0.4mm 1.6mm; margin-left: 2mm; vertical-align: 1px; }
+
+/* ---------- Nr. 4 ---------- */
+.ia-flow { margin-top: 5mm; padding: 6mm 7mm 5mm; }
+.ia-flow h3 { font-size: 11.5pt; font-weight: 800; color: #0E1A3A; }
+.ia-nodes { display: grid; grid-template-columns: 1fr 11mm 1fr 11mm 1fr; align-items: stretch; margin-top: 5mm; }
+.ia-node { border: 1.5px solid #DDE3EE; border-radius: 9px; padding: 4mm 4mm 3.5mm; text-align: center; background: #FBFCFE; }
+.ia-node.ia-c2 { border-color: #3CC8D8; background: #F0FAFC; }
+.ia-node .ia-ico { width: 11mm; height: 11mm; display: block; margin: 0 auto; }
+.ia-node .ia-tagline { display: inline-block; margin-top: 2.5mm; font-size: 7.6pt; font-weight: 800; letter-spacing: .6px; text-transform: uppercase; color: #6A7896; }
+.ia-node b { display: block; font-size: 10pt; color: #0E1A3A; margin-top: 1mm; line-height: 1.3; }
+.ia-node span { display: block; font-size: 8.4pt; color: #4A5878; line-height: 1.4; margin-top: 1.5mm; }
+.ia-arrow { display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 6.8pt; color: #6A7896; font-weight: 700; text-align: center; line-height: 1.2; }
+.ia-arrow i { display: block; width: 7mm; height: 2px; background: #9AA6BD; position: relative; margin: 1.2mm 0; }
+.ia-arrow i::after { content: ''; position: absolute; right: -1px; top: -3px; border-left: 6px solid #9AA6BD; border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+.ia-rule { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; margin-top: 4.5mm; }
+.ia-rule div { background: #F6F8FC; border-radius: 7px; padding: 3mm 3.5mm; font-size: 8.8pt; color: #4A5878; line-height: 1.4; }
+.ia-rule b { color: #0E1A3A; font-size: 13pt; font-weight: 800; margin-right: 1.5mm; }
+.ia-mistakes { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-top: 5mm; }
+.ia-mist { padding: 4.5mm 5mm; display: grid; grid-template-columns: 7mm 1fr; gap: 3mm; }
+.ia-mist .ia-x { width: 6.5mm; height: 6.5mm; border-radius: 50%; background: #FDECEC; color: #C23B41; font-weight: 800; font-size: 10pt; display: flex; align-items: center; justify-content: center; }
+.ia-mist b { display: block; font-size: 9.8pt; color: #0E1A3A; line-height: 1.35; }
+.ia-mist span { display: block; font-size: 8.7pt; color: #4A5878; line-height: 1.45; margin-top: 1.2mm; }
+.ia-sect { font-size: 11.5pt; font-weight: 800; color: #0E1A3A; margin-top: 6mm; }
+.ia-digits { display: grid; grid-template-columns: repeat(5, 1fr); gap: 3mm; margin-top: 5mm; }
+.ia-dg { padding: 4mm 3mm 3.5mm; text-align: center; }
+.ia-dg .ia-d { font-size: 28pt; font-weight: 800; line-height: 1; color: #0E1A3A; }
+.ia-dg span { display: block; font-size: 8.3pt; color: #4A5878; line-height: 1.35; margin-top: 2mm; }
+.ia-dg.ia-new { background: #0E1A3A; }
+.ia-dg.ia-new .ia-d { color: #3CC8D8; }
+.ia-dg.ia-new span { color: #C9D1E3; }
+.ia-dg.ia-new em { display: block; font-style: normal; font-size: 7pt; font-weight: 800; letter-spacing: .8px; color: #4FD1A5; margin-bottom: 1.5mm; }
+.ia-dg em.ia-sp { visibility: hidden; }
+.ia-expl { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin-top: 4mm; }
+.ia-expl .ia-card { padding: 4.5mm 5mm; border-top: 3px solid #3CC8D8; }
+.ia-expl b { display: block; font-size: 10pt; color: #0E1A3A; }
+.ia-expl span { display: block; font-size: 8.9pt; color: #4A5878; line-height: 1.45; margin-top: 1.2mm; }
+.@N4 @PG3 .ia-todo li { padding: 2.4mm 0; }
+.ia-stack .ia-c-grey { color: #4A5878; }
+.ia-steps { list-style: none; }
+.ia-donut-wrap p { margin-top: 0; }
+.ia-donut-wrap svg { flex: none; }
+.ia-todo h3 { font-size: 11.5pt; font-weight: 800; color: #0E1A3A; }
+.ia-sect h3, h3.ia-sect { font-size: 11.5pt; }
+.ia-br { display: inline; }
+/* longer English texts of issue 1, page 2: a little tighter so nothing touches the footer */
+.ia-n1 .ia-pg2 .ia-bar-row { margin-top: 3mm; }
+.ia-n1 .ia-pg2 .ia-y26 { margin-top: 4mm; }
+.ia-n1 .ia-pg2 .ia-two { margin-top: 4mm; }

@@ -1,0 +1,169 @@
+<!--
+    BackupBot framework contract (RO). Edit the text freely; keep the ${...} variables.
+    The list of all variables is at the end of app/Controllers/Admin/Contracts.php (AVAILABLE_VARIABLES).
+-->
+<h1>CONTRACT-CADRU DE PRESTĂRI SERVICII</h1>
+<div class="subtitle">Servicii de backup și stocare cloud – BackupBot</div>
+
+<table class="meta">
+    <tr>
+        <td class="label">Contract nr.:</td>
+        <td><strong>${CONTRACT_NUMBER}</strong></td>
+    </tr>
+    <tr>
+        <td class="label">Data:</td>
+        <td><strong>${CONTRACT_DATE}</strong></td>
+    </tr>
+</table>
+
+<h2>CAPITOLUL I – PĂRȚILE CONTRACTANTE</h2>
+<p><span class="art">Art. 1.1.</span> <strong>PRESTATORUL:</strong> <strong>${COMPANY_NAME}</strong>, cu sediul social
+    în ${COMPANY_ADDRESS}, CUI ${COMPANY_TAX_CODE}, înregistrată la Registrul Comerțului sub nr.
+    ${COMPANY_TRADE_REGISTER}, cont IBAN ${COMPANY_IBAN}, deschis la ${COMPANY_BANK}, reprezentată legal prin
+    ${COMPANY_REPRESENTATIVE}, în calitate de ${COMPANY_REPRESENTATIVE_FUNCTION}, care operează marca DataRunix,
+    denumită în continuare „PRESTATORUL”.</p>
+<p><span class="art">Art. 1.2.</span> <strong>BENEFICIARUL:</strong> ${CLIENT_BLOCK}, denumit(ă) în continuare
+    „BENEFICIARUL”.</p>
+<p>PRESTATORUL și BENEFICIARUL sunt denumite împreună „Părțile”.</p>
+
+<h2>CAPITOLUL II – OBIECTUL CONTRACTULUI</h2>
+<p><span class="art">Art. 2.1.</span> Obiectul Contractului îl constituie acordarea licențelor de utilizare a aplicației
+    BackupBot și furnizarea serviciilor asociate: backup automatizat, criptare, stocare în Cloud DataRunix (după caz),
+    notificări și suport tehnic.</p>
+<p><span class="art">Art. 2.2.</span> Serviciile includ:</p>
+<ul>
+    <li>backup automatizat pentru fișiere, foldere și baze de date (MySQL / MariaDB, PostgreSQL, SQL Server, Firebird,
+        SQLite, Access);</li>
+    <li>criptarea backup-urilor pe calculatorul BENEFICIARULUI (AES-256-GCM), înainte ca acestea să părăsească
+        calculatorul;</li>
+    <li>păstrarea backup-urilor local, pe destinații proprii ale BENEFICIARULUI (disc, NAS, folder de rețea, server
+        SFTP) și/sau în Cloud DataRunix;</li>
+    <li>notificări prin email privind backup-urile, spațiul de stocare și licența;</li>
+    <li>actualizări automate ale aplicației și suport tehnic.</li>
+</ul>
+<p><span class="art">Art. 2.3.</span> Licențele contractate (calculatoarele), produsul, perioada, modul de stocare și
+    spațiul în cloud pentru fiecare licență sunt cele din <strong>Anexa 1 – Specificații tehnice și licențe</strong>. La
+    adăugarea sau prelungirea unor licențe, Părțile semnează o Anexă 1 actualizată, care o înlocuiește pe cea
+    anterioară.</p>
+
+<h2>CAPITOLUL III – LICENȚIERE ȘI UTILIZARE</h2>
+<p><span class="art">Art. 3.1.</span> PRESTATORUL acordă BENEFICIARULUI, pentru fiecare licență din Anexa 1, un drept
+    limitat, neexclusiv și netransferabil de utilizare a aplicației BackupBot, pe durata licenței.</p>
+<p><span class="art">Art. 3.2.</span> Fiecare licență se activează pe un singur calculator și are propriul spațiu în
+    Cloud DataRunix. La înlocuirea calculatorului, BENEFICIARUL poate muta singur licența pe calculatorul nou, din
+    aplicație, cel mult o dată la 7 zile; pe calculatorul vechi, backup-urile se opresc.</p>
+<p><span class="art">Art. 3.3.</span> Aplicația verifică licența la serverul PRESTATORULUI cel mult o dată pe zi. Fără
+    conexiune la internet, aplicația continuă să funcționeze o perioadă limitată, după care backup-urile se opresc până
+    la reconectare.</p>
+<p><span class="art">Art. 3.4.</span> La depășirea spațiului în cloud al unei licențe, BENEFICIARUL este avertizat, iar
+    peste un prag de depășire urcarea în cloud se suspendă; backup-urile locale și pe destinațiile proprii continuă.</p>
+<p><span class="art">Art. 3.5.</span> La expirarea unei licențe (și după o eventuală perioadă de grație convenită),
+    backup-urile automate ale acesteia se opresc. Prelungirea licenței le repornește automat, fără reinstalare.</p>
+<p><span class="art">Art. 3.6.</span> BENEFICIARUL nu are dreptul să sublicențieze, să revândă, să decompileze, să
+    modifice aplicația ori să ocolească sistemul de licențiere.</p>
+<p><span class="art">Art. 3.7.</span> Aplicația se actualizează automat și instalează doar versiuni semnate digital de
+    PRESTATOR. PRESTATORUL recomandă păstrarea actualizărilor automate active, pentru corecturile de securitate.</p>
+
+<h2>CAPITOLUL IV – OBLIGAȚIILE PĂRȚILOR</h2>
+<p><span class="art">Art. 4.1.</span> PRESTATORUL se obligă:</p>
+<ul>
+    <li>să furnizeze serviciile conform Contractului și anexelor;</li>
+    <li>să aplice măsuri tehnice și organizatorice adecvate pentru securitatea datelor, conform Anexei 4 (DPA);</li>
+    <li>să publice actualizări de securitate și stabilitate și să remedieze erorile critice într-un termen rezonabil;
+    </li>
+    <li>să ofere suport tehnic conform Anexei 2 (SLA).</li>
+</ul>
+<p><span class="art">Art. 4.2.</span> BENEFICIARUL se obligă:</p>
+<ul>
+    <li>să utilizeze serviciile conform destinației lor și în limitele licențelor contractate;</li>
+    <li>să configureze corect backup-urile (ce se salvează, unde și cât de des) și să le programeze într-un interval în
+        care calculatorul este pornit și conectat la rețea;</li>
+    <li>să verifice periodic backup-urile, inclusiv prin restaurări de test, să citească notificările primite și să
+        remedieze erorile semnalate;</li>
+    <li>să păstreze în siguranță cheile de criptare, parolele și fișierul de configurare primit;</li>
+    <li>să informeze fără întârziere PRESTATORUL despre orice neregulă constatată în funcționarea aplicației;</li>
+    <li>să asigure legalitatea datelor pe care le salvează și existența unui temei legal pentru prelucrarea lor.</li>
+</ul>
+<p><span class="art">Art. 4.3.</span> Instalarea aplicației se face de către BENEFICIAR, pe baza fișierului de
+    configurare furnizat de PRESTATOR.</p>
+<p><span class="art">Art. 4.4.</span> La cererea BENEFICIARULUI, PRESTATORUL poate oferi asistență la instalare prin
+    acces de la distanță (de exemplu TeamViewer sau AnyDesk), numai cu acordul expres al BENEFICIARULUI și prin
+    aplicații instalate și pornite de acesta. PRESTATORUL nu are acces permanent la sistemele BENEFICIARULUI.</p>
+<p><span class="art">Art. 4.5.</span> PRESTATORUL nu răspunde pentru backup-uri neexecutate din cauza indisponibilității
+    calculatorului, a rețelei sau a destinațiilor proprii ale BENEFICIARULUI.</p>
+
+<h2>CAPITOLUL V – SECURITATE, CRIPTARE ȘI CLOUD</h2>
+<p><span class="art">Art. 5.1.</span> Backup-urile sunt criptate pe calculatorul BENEFICIARULUI (AES-256-GCM), cu o
+    pereche de chei post-cuantică (X25519 + ML-KEM-768) sau cu o parolă alese ori generate la configurare. PRESTATORUL
+    nu stochează cheile de criptare, nu are o cheie principală (master) și nu poate citi conținutul backup-urilor,
+    inclusiv al celor din Cloud DataRunix.</p>
+<p><span class="art">Art. 5.2.</span> La configurare, BENEFICIARUL poate alege să își trimită cheile de criptare, ca
+    rezervă, pe propria adresă de email; mesajul trece prin serviciul de email al PRESTATORULUI doar în tranzit și nu
+    este păstrat de acesta, iar parola cheii, dacă există, nu este trimisă. BENEFICIARUL răspunde exclusiv de păstrarea
+    și
+    securizarea cheilor. Pierderea cheii private (sau a parolei ei) ori a parolei de backup face backup-urile imposibil
+    de deschis, definitiv; PRESTATORUL nu le poate recupera în niciun fel.</p>
+<p><span class="art">Art. 5.3.</span> Backup-urile din Cloud DataRunix sunt stocate criptate, la un furnizor de
+    infrastructură, într-un centru de date din Uniunea Europeană. Fiecare licență are acces doar la propriul spațiu.</p>
+<p><span class="art">Art. 5.4.</span> Retenția în cloud este aplicată de serverul PRESTATORULUI: se păstrează cel puțin
+    ultimele 5 copii din fiecare tip de backup, iar copiile mai vechi se șterg doar după ce au cel puțin 10 zile. Pentru
+    protecție împotriva programelor de tip ransomware, aplicația de pe calculator nu poate șterge backup-uri din cloud,
+    iar backup-urile recente sunt protejate la ștergere și de infrastructura de stocare.</p>
+<p><span class="art">Art. 5.5.</span> PRESTATORUL nu răspunde pentru incidente de securitate cauzate de neglijența
+    BENEFICIARULUI, de sisteme nesecurizate sau infectate cu programe malițioase ale BENEFICIARULUI ori de compromiterea
+    credențialelor sau a cheilor de criptare ale acestuia.</p>
+
+<h2>CAPITOLUL VI – NOTIFICĂRI</h2>
+<p><span class="art">Art. 6.1.</span> Aplicația trimite notificări despre rezultatul backup-urilor (succes, avertisment,
+    eroare), despre spațiul de stocare și despre licență, la adresele de email confirmate de BENEFICIAR. Notificările
+    pot fi trimise prin serverul de email al PRESTATORULUI și conțin numele calculatorului și descrierea erorilor, care
+    pot include nume de foldere sau de baze de date.</p>
+<p><span class="art">Art. 6.2.</span> PRESTATORUL trimite separat notificări privind apropierea și data expirării
+    licențelor.</p>
+<p><span class="art">Art. 6.3.</span> PRESTATORUL nu răspunde dacă notificările nu sunt recepționate sau consultate din
+    cauze independente de el, inclusiv clasificarea lor ca spam de sistemele de email ale BENEFICIARULUI.</p>
+
+<h2>CAPITOLUL VII – PREȚURI ȘI FACTURARE</h2>
+<p><span class="art">Art. 7.1.</span> Prețurile și condițiile de plată sunt cele din <strong>Anexa 3 – Prețuri și
+        condiții comerciale</strong>.</p>
+<p><span class="art">Art. 7.2.</span> Neplata facturilor la termen poate conduce la suspendarea serviciilor pentru
+    licențele respective.</p>
+
+<h2>CAPITOLUL VIII – RĂSPUNDERE</h2>
+<p><span class="art">Art. 8.1.</span> PRESTATORUL nu răspunde pentru daune indirecte, pierderi de profit sau pierderi de
+    date cauzate de configurarea incorectă, de utilizarea necorespunzătoare, de pierderea cheilor de criptare, de
+    defecțiunile echipamentelor ori de destinațiile proprii ale BENEFICIARULUI.</p>
+<p><span class="art">Art. 8.2.</span> Răspunderea totală a PRESTATORULUI este limitată la valoarea achitată de
+    BENEFICIAR pentru servicii în ultimele 12 luni, cu excepția prejudiciilor cauzate cu intenție sau din culpă gravă.
+</p>
+<p><span class="art">Art. 8.3.</span> Niciuna dintre Părți nu răspunde pentru neexecutarea obligațiilor cauzată de forța
+    majoră.</p>
+
+<h2>CAPITOLUL IX – CONFIDENȚIALITATE ȘI DATE PERSONALE</h2>
+<p><span class="art">Art. 9.1.</span> Părțile păstrează confidențialitatea informațiilor obținute în executarea
+    Contractului.</p>
+<p><span class="art">Art. 9.2.</span> Prelucrarea datelor cu caracter personal de către PRESTATOR în numele
+    BENEFICIARULUI se face conform <strong>Anexei 4 – Acord privind prelucrarea datelor (DPA)</strong>.</p>
+
+<h2>CAPITOLUL X – DURATĂ ȘI ÎNCETARE</h2>
+<p><span class="art">Art. 10.1.</span> Contractul intră în vigoare la data semnării și rămâne valabil cât timp
+    BENEFICIARUL are cel puțin o licență în vigoare conform Anexei 1.</p>
+<p><span class="art">Art. 10.2.</span> La încetarea unei licențe, dreptul de utilizare a acesteia încetează.
+    Backup-urile ei din Cloud DataRunix se păstrează încă 30 de zile, pentru restaurare sau prelungire, apoi se șterg
+    definitiv, cu excepția cazului în care Părțile convin altfel. Backup-urile locale și de pe destinațiile proprii
+    rămân la BENEFICIAR.</p>
+<h2>CAPITOLUL XI – DISPOZIȚII FINALE</h2>
+<p><span class="art">Art. 11.1.</span> Contractul se completează cu Termenii și condițiile BackupBot și cu Termenii și
+    condițiile generale DataRunix, publicate pe www.datarunix.com. În caz de neconcordanță, prevalează Contractul și
+    anexele sale.</p>
+<p><span class="art">Art. 11.2.</span> Anexele fac parte integrantă din Contract: Anexa 1 – Specificații tehnice și
+    licențe; Anexa 2 – Acord privind nivelul serviciilor (SLA); Anexa 3 – Prețuri și condiții comerciale; Anexa 4 –
+    Acord privind prelucrarea datelor (DPA).</p>
+<p><span class="art">Art. 11.3.</span> Comunicările între Părți se fac în scris, inclusiv prin email: pentru suport
+    tehnic la support@datarunix.com, pentru aspecte contractuale la office@datarunix.com.</p>
+<p><span class="art">Art. 11.4.</span> Contractul este guvernat de legea română. Litigiile care nu se soluționează pe
+    cale amiabilă se soluționează de instanțele competente din România.</p>
+<p>Contractul a fost încheiat astăzi, ${CONTRACT_DATE}, în două exemplare, câte unul pentru fiecare Parte, sau în format
+    electronic, semnat de ambele Părți.</p>
+
+${SIGNATURES}

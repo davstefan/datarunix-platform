@@ -1,0 +1,27 @@
+<!--
+    Signature block, inserted where a template writes ${SIGNATURES}.
+    ${COMPANY_SIGNATURE} = the provider's signature + stamp image (Documents tab), or nothing when it is off.
+    ${CLIENT_SIGNATURE} = the client's signature when the documents are signed online (empty before).
+-->
+<table class="signatures">
+    <tr>
+        <td>
+            <strong>PRESTATOR</strong><br><br>
+            ${COMPANY_NAME}<br>
+            Reprezentant: ${COMPANY_REPRESENTATIVE}
+        </td>
+        <td>
+            <strong>BENEFICIAR</strong><br><br>
+            ${CLIENT_NAME}<br>
+            Reprezentant: ${CLIENT_REPRESENTATIVE}
+        </td>
+    </tr>
+    <tr>
+        <td class="sign-area">${COMPANY_SIGNATURE}</td>
+        <td class="sign-area">${CLIENT_SIGNATURE}</td>
+    </tr>
+    <tr>
+        <td>______________________________<br><span class="note">Semnătura</span></td>
+        <td>______________________________<br><span class="note">Semnătura</span></td>
+    </tr>
+</table>

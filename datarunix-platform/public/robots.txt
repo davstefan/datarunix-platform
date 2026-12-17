@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /admin-panel/
+Disallow: /customer/
+Disallow: /account/
+Disallow: /cart/
+Disallow: /api/
+Disallow: /backupbot-api/
+Disallow: /search
+
+Sitemap: https://www.datarunix.com/sitemap.xml

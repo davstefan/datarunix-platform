@@ -1,0 +1,129 @@
+/* Common style of the contract documents (mPDF). Edit freely: every template uses it. */
+body {
+    font-family: dejavusans;
+    font-size: 9.5pt;
+    line-height: 1.45;
+    color: #1f2937;
+}
+
+h1 {
+    font-size: 15pt;
+    text-align: center;
+    color: #1e3a5f;
+    margin: 0 0 2pt 0;
+}
+
+h1.annex {
+    font-size: 13pt;
+    letter-spacing: 1pt;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 12pt;
+    font-weight: bold;
+    color: #1e3a5f;
+    margin: 0 0 14pt 0;
+}
+
+h2 {
+    font-size: 10.5pt;
+    color: #1e3a5f;
+    margin: 14pt 0 5pt 0;
+    padding-bottom: 2pt;
+    border-bottom: 0.5pt solid #c7d2e0;
+}
+
+p {
+    margin: 0 0 5pt 0;
+    text-align: justify;
+}
+
+.art {
+    font-weight: bold;
+    color: #2563a8;
+}
+
+ul {
+    margin: 0 0 6pt 0;
+    padding-left: 16pt;
+}
+
+li {
+    margin-bottom: 2pt;
+    text-align: justify;
+}
+
+.meta {
+    width: 100%;
+    margin: 0 0 12pt 0;
+    border-collapse: collapse;
+}
+
+.meta td {
+    padding: 2pt 0;
+    font-size: 9.5pt;
+}
+
+.meta td.label {
+    width: 32%;
+    color: #475569;
+}
+
+table.data {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4pt 0 8pt 0;
+}
+
+table.data th {
+    background: #e8eef6;
+    color: #1e3a5f;
+    font-weight: bold;
+    text-align: left;
+    padding: 4pt 5pt;
+    border: 0.5pt solid #c7d2e0;
+    font-size: 8.5pt;
+}
+
+table.data td {
+    padding: 4pt 5pt;
+    border: 0.5pt solid #c7d2e0;
+    font-size: 8.5pt;
+    vertical-align: top;
+}
+
+table.data td.num,
+table.data th.num {
+    text-align: right;
+}
+
+table.data tr.total td {
+    font-weight: bold;
+    background: #f3f6fa;
+}
+
+.note {
+    font-size: 8pt;
+    color: #475569;
+}
+
+.signatures {
+    width: 100%;
+    margin-top: 10pt;
+    border-collapse: collapse;
+    page-break-inside: avoid;
+}
+
+.signatures td {
+    width: 50%;
+    vertical-align: top;
+    padding: 0 10pt 0 0;
+    font-size: 9.5pt;
+}
+
+.signatures td.sign-area {
+    height: 16mm;
+    vertical-align: bottom;
+    padding: 2pt 0;
+}

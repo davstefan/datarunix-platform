@@ -1,0 +1,156 @@
+<!--
+    Annex 4 (RO) = the published DPA v1.3 (backupbot/docs/legal/BackupBot_DPA_v1.3_RO.docx), word for word,
+    with the client filled in. When the DPA changes, change it here too (and the version below).
+-->
+<h1 class="annex">ANEXA 4</h1>
+<div class="subtitle">Acord privind prelucrarea datelor cu caracter personal (DPA)</div>
+
+<table class="meta">
+    <tr>
+        <td class="label">La contractul nr.:</td>
+        <td><strong>${CONTRACT_NUMBER}</strong></td>
+    </tr>
+    <tr>
+        <td class="label">Versiunea DPA:</td>
+        <td>1.3, în vigoare din 15.12.2026</td>
+    </tr>
+    <tr>
+        <td class="label">Data anexei:</td>
+        <td>${CONTRACT_DATE}</td>
+    </tr>
+</table>
+<p class="note">Art. 28 din Regulamentul (UE) 2016/679 (GDPR).</p>
+
+<h2>1. Părțile</h2>
+<p><strong>Operatorul:</strong> ${CLIENT_BLOCK} („Clientul”).</p>
+<p><strong>Persoana împuternicită:</strong> ${COMPANY_NAME}, cu sediul în ${COMPANY_ADDRESS}, CUI ${COMPANY_TAX_CODE},
+    înregistrată la Registrul Comerțului sub nr. ${COMPANY_TRADE_REGISTER}, care operează marca DataRunix („DataRunix”).
+</p>
+<p>Acordul face parte din Termenii BackupBot și din contractul nr. ${CONTRACT_NUMBER}. Se aplică pe toată durata în care
+    DataRunix prelucrează date în numele Clientului.</p>
+
+<h2>2. Obiectul și durata</h2>
+<p>DataRunix prelucrează date cu caracter personal în numele Clientului numai pentru a furniza serviciul BackupBot:
+    stocarea backup-urilor criptate în Cloud DataRunix, validarea licenței, transmiterea notificărilor și suportul
+    tehnic. Durata prelucrării este durata licenței (sau a perioadei de test), plus termenele de păstrare din secțiunea
+    9.</p>
+
+<h2>3. Natura prelucrării și datele</h2>
+<p>Backup-urile sunt criptate pe calculatorul Clientului, cu chei care rămân la Client, înainte de a fi transmise.
+    DataRunix le stochează și le șterge, dar nu le poate citi: nu deține cheile și nu are acces la conținut. Categoriile
+    de date din backup-uri sunt stabilite exclusiv de Client.</p>
+<p>DataRunix prelucrează în clar doar datele tehnice și de contact necesare serviciului, descrise în Anexa 1 a
+    prezentului Acord.</p>
+
+<h2>4. Instrucțiunile Clientului</h2>
+<p>DataRunix prelucrează datele numai pe baza instrucțiunilor documentate ale Clientului, constând în prezentul Acord,
+    Termeni, contract și configurarea făcută de Client în BackupBot (ce se salvează, unde și cu ce retenție). DataRunix
+    informează Clientul dacă o instrucțiune încalcă legislația privind protecția datelor.</p>
+
+<h2>5. Confidențialitate</h2>
+<p>Persoanele autorizate de DataRunix să prelucreze datele sunt obligate la confidențialitate și au acces doar în măsura
+    necesară îndeplinirii sarcinilor lor.</p>
+
+<h2>6. Securitatea prelucrării</h2>
+<p>DataRunix aplică măsurile tehnice și organizatorice din Anexa 2 a prezentului Acord, adecvate riscului, conform art.
+    32 GDPR, și le poate actualiza fără a reduce nivelul de protecție.</p>
+
+<h2>7. Subprocesatori</h2>
+<p>Clientul autorizează DataRunix să folosească subprocesatorii din Anexa 3 a prezentului Acord. DataRunix informează
+    Clientul cu cel puțin 30 de zile înainte de adăugarea sau înlocuirea unui subprocesator; Clientul poate obiecta
+    motivat, iar dacă obiecția nu poate fi rezolvată, poate înceta serviciul. DataRunix impune subprocesatorilor
+    obligații de protecție a datelor echivalente cu cele din prezentul Acord și răspunde față de Client pentru
+    îndeplinirea lor.</p>
+
+<h2>8. Transferuri în afara SEE</h2>
+<p>Backup-urile sunt stocate în Uniunea Europeană. Unii subprocesatori sunt societăți cu sediul în afara Spațiului
+    Economic European; orice transfer se face numai pe baza mecanismelor prevăzute de capitolul V GDPR (de exemplu
+    Cadrul UE–SUA privind protecția datelor sau clauzele contractuale standard).</p>
+
+<h2>9. Ștergerea datelor</h2>
+<ul>
+    <li>pe durata serviciului, backup-urile din cloud se șterg conform retenției: se păstrează cel puțin ultimele 5
+        copii din fiecare tip, iar copiile mai vechi se șterg după ce au cel puțin 10 zile; un backup complet se
+        păstrează însă cât timp de el depinde o copie diferențială păstrată;</li>
+    <li>perioada de test: backup-urile din cloud se șterg definitiv la 10 zile după expirare, dacă licența nu este
+        prelungită;</li>
+    <li>licența plătită: backup-urile din cloud se păstrează 30 de zile după încetare, pentru restaurare sau reînnoire,
+        apoi se șterg definitiv, cu excepția cazului în care se convine altfel;</li>
+    <li>datele tehnice se păstrează cel mult 12 luni de la colectare, iar datele de facturare și contractuale pe durata
+        impusă de legislația financiar-contabilă.</li>
+</ul>
+<p>Pe durata serviciului, Clientul își poate descărca oricând propriile backup-uri din BackupBot.</p>
+
+<h2>10. Asistență acordată Clientului</h2>
+<p>DataRunix asistă Clientul, în măsura posibilă și ținând seama de natura prelucrării, la îndeplinirea obligațiilor
+    privind drepturile persoanelor vizate, securitatea, evaluările de impact și consultarea autorității de supraveghere.
+    Cererile persoanelor vizate primite direct de DataRunix sunt transmise Clientului fără întârziere.</p>
+
+<h2>11. Încălcarea securității datelor</h2>
+<p>DataRunix notifică Clientul fără întârzieri nejustificate, în cel mult 48 de ore de la constatare, orice încălcare a
+    securității datelor prelucrate în numele său, cu informațiile disponibile despre natura incidentului, datele
+    afectate, consecințele probabile și măsurile luate.</p>
+
+<h2>12. Audit și informare</h2>
+<p>DataRunix pune la dispoziția Clientului informațiile necesare pentru a demonstra respectarea obligațiilor din
+    prezentul Acord și permite audituri rezonabile, efectuate cu notificare prealabilă de cel puțin 30 de zile, în
+    timpul programului de lucru și cu respectarea confidențialității, pe cheltuiala Clientului.</p>
+
+<h2>13. Răspundere și dispoziții finale</h2>
+<p>Răspunderea părților este cea prevăzută în Termeni și contract, în limitele permise de GDPR. În caz de neconcordanță
+    privind protecția datelor, prezentul Acord prevalează. Acordul este guvernat de legea română.</p>
+
+<h2>Anexa 1 la DPA — Detaliile prelucrării</h2>
+<ul>
+    <li><strong>Persoane vizate:</strong> angajații, colaboratorii și clienții Clientului ale căror date se află în
+        fișierele și bazele de date salvate; persoanele de contact ale Clientului.</li>
+    <li><strong>Date din backup-uri:</strong> orice categorie aleasă de Client; stocate exclusiv criptat, fără acces al
+        DataRunix.</li>
+    <li><strong>Date tehnice:</strong> numele licenței, identificatorul tehnic și numele calculatorului, adresa IP,
+        versiunea BackupBot, data verificărilor de licență, data și dimensiunea backup-urilor, spațiul ocupat în cloud, programarea
+        backup-urilor (ziua și ora) și adresele de email pentru notificări.
+    </li>
+    <li><strong>Date de contact:</strong> numele firmei, persoana de contact, adresa de email și telefonul.</li>
+    <li><strong>Scopuri:</strong> stocarea backup-urilor, validarea licenței și a calculatoarelor, semnalarea
+        backup-urilor care nu mai rulează, notificări, suport, facturare.</li>
+</ul>
+
+<h2>Anexa 2 la DPA — Măsuri tehnice și organizatorice</h2>
+<ul>
+    <li>criptarea backup-urilor pe calculatorul Clientului (AES-256-GCM, cu pereche de chei post-cuantică X25519 +
+        ML-KEM-768 sau parolă), cu chei pe care DataRunix nu le stochează (emailul opțional cu cheile, trimis la cererea
+        Clientului, trece prin serviciul de email al DataRunix doar în tranzit);</li>
+    <li>transmisie exclusiv prin conexiuni criptate (TLS);</li>
+    <li>acces separat pe client: fiecare licență are propria cheie și primește drept de acces doar la propriul spațiu
+        din cloud, pentru o durată limitată;</li>
+    <li>protecție împotriva ștergerii: calculatoarele clienților nu pot șterge backup-uri din cloud, iar backup-urile
+        recente sunt protejate la nivelul infrastructurii de stocare;</li>
+    <li>parolele salvate în aplicație (email, baze de date, rețea) sunt criptate pe calculatorul Clientului;</li>
+    <li>actualizări semnate digital: aplicația instalează doar versiuni semnate de DataRunix;</li>
+    <li>acces administrativ limitat la personalul autorizat, cu autentificare;</li>
+    <li>jurnalizarea verificărilor de licență și păstrarea limitată a datelor tehnice.</li>
+</ul>
+
+<h2>Anexa 3 la DPA — Subprocesatori</h2>
+<table class="data">
+    <tr>
+        <th style="width:24%">Subprocesator</th>
+        <th>Activitate</th>
+    </tr>
+    <tr>
+        <td>Backblaze, Inc.</td>
+        <td>stocarea backup-urilor criptate; centru de date în Uniunea Europeană (Amsterdam, Țările de Jos).</td>
+    </tr>
+    <tr>
+        <td>Cloudflare, Inc.</td>
+        <td>intermedierea validării licenței, autorizarea accesului la stocare, distribuirea actualizărilor, transmiterea
+            emailurilor (notificări și emailul opțional cu cheile, doar în tranzit); prelucrează date tehnice și, în
+            tranzit, aceste emailuri, nu conținutul backup-urilor, care ajunge direct la stocare.</td>
+    </tr>
+    <tr>
+        <td>ClausWeb</td>
+        <td>găzduirea bazei de date a licențelor, a site-ului www.datarunix.com și a serviciului de email.</td>
+    </tr>
+</table>
+
+${SIGNATURES}

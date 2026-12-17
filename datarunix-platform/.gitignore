@@ -1,0 +1,29 @@
+# Secrets and local settings
+.env
+*.key
+*.cer
+*.pem
+.vscode/
+.idea/
+
+# Dependencies and runtime files
+/vendor/
+composer.lock
+/writable/*
+!/writable/.gitkeep
+/build/
+error_log
+*.log
+
+# Uploaded and generated content, media, third-party admin template
+/public/upload/
+/public/files/
+/public/assets/admin/
+/public/assets/frontend/datarunix/videos/
+/public/assets/frontend/datarunix/libs/
+*.min.css
+phpinfo.php
+clear-cache.php
+
+Thumbs.db
+.DS_Store
